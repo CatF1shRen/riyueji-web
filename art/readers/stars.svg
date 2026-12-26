@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" fill="#edc989">
+  <defs>
+    <path id="s" d="M0-7Q.7-.8 4.5 0 1 .8 0 7-.7 1-4.5 0-.7-.8 0-7Z"/>
+    <pattern id="dots" width="318" height="241" patternUnits="userSpaceOnUse">
+      <circle r="1" cx="32" cy="81"/><circle r=".8" cx="226" cy="39"/>
+      <circle r=".8" cx="251" cy="47"/><circle r=".9" cx="162" cy="189"/>
+      <circle r=".8" cx="24" cy="181"/><circle r="1" cx="248" cy="228"/>
+      <circle r=".75" cx="289" cy="111"/><circle r="1.1" cx="79" cy="127"/>
+      <circle r=".7" cx="71" cy="34"/><circle r=".9" cx="195" cy="92"/>
+      <circle r=".6" cx="318" cy="194"/><circle r=".7" cx="115" cy="21"/>
+      <circle r=".55" cx="123" cy="97"/><circle r="1" cx="184" cy="155"/>
+      <circle r="1.2" cx="231" cy="198"/><circle r=".6" cx="152" cy="206"/>
+      <circle r=".8" cx="102" cy="211"/><circle r=".7" cx="9" cy="14"/>
+      <circle r=".6" cx="47" cy="159"/><circle r="1.35" cx="268" cy="77"/>
+    </pattern>
+  </defs>
+  <path d="M0 0h1000v420H0z" opacity=".62" fill="url(#dots)"/>
+  <use href="#s" x="270" y="70"/><use href="#s" x="709" y="155"/><use href="#s" x="223" y="204"/>
+  <use href="#s" x="926" y="40"/><use href="#s" x="316" y="177"/><use href="#s" x="61" y="168"/>
+  <use href="#s" x="661" y="52"/><use href="#s" x="397" y="121"/><use href="#s" x="589" y="197"/>
+  <path fill="none" stroke="#c0a56a" stroke-width=".65" opacity=".5" d="M270 70l25-18 42 6 16-25M661 52l37 9 28-14 51-12M0 280l61-112 34 78M926 40l39 29 19 61"/>
+  <g stroke="#edc989" fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M295 52h0M337 58h0M353 33h0M698 61h0M726 47h0M777 35h0M965 69h0M984 130h0"/>
+  </g>
+</svg>

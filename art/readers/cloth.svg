@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" fill="none" stroke="#d7b379">
+  <defs>
+    <path id="spark" d="M0-10 Q1-1 7 0 1 1 0 10-1 1-7 0-1-1 0-10Z" fill="#d7b379" stroke="none"/>
+    <g id="side">
+      <path opacity=".6" d="M0 24H293l36 32H195l-36 32H0M0 30H276l22 20H191l-36 32H0"/>
+      <path d="M152 157H0m65-51a51 51 0 0 1 0 102m0-93a42 42 0 0 1 0 84" opacity=".4"/>
+      <path d="M65 106v102M51 143l28 28m0-28-28 28" opacity=".8"/>
+      <use href="#spark" x="65" y="157"/><use href="#spark" x="152" y="157"/>
+      <use href="#spark" x="194" y="53"/>
+      <path d="M98 251h37l27-27h52M164 280a350 350 0 0 1 672 0M172 282a342 342 0 0 1 656 0" opacity=".58"/>
+      <path d="M120 256h24l23-23h51M120 298a380 380 0 0 1 760 0" opacity=".33" stroke-dasharray="2 7"/>
+    </g>
+  </defs>
+  <g stroke-width="1.2" opacity=".75">
+    <use href="#side"/><use href="#side" transform="translate(1000 0) scale(-1 1)"/>
+    <path d="M258 192l22 11 20-16M742 192l-22 11-20-16" opacity=".5"/>
+    <use href="#spark" x="270" y="147"/><use href="#spark" x="730" y="147"/>
+    <path d="M250 238h500M18 432H982" opacity=".35"/>
+  </g>
+</svg>

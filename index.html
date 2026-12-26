@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN" data-deck="minimal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0c0e19">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="same-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="description" content="在日月集，体验简约、异画和经典三套塔罗牌。可抽一张、三张或五张，选择喜欢的塔罗师进行本地牌义解读。">
+  <meta property="og:title" content="日月集 · 塔罗">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="在日月集，体验简约、异画和经典三套塔罗牌。可抽一张、三张或五张，选择喜欢的塔罗师进行本地牌义解读。">
+  <meta property="og:url" content="https://catf1shren.github.io/riyueji-web/">
+  <meta property="og:image" content="https://catf1shren.github.io/riyueji-web/art/vision/major-18.webp">
+  <meta property="og:image:alt" content="日月集 · 月亮">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="canonical" href="https://catf1shren.github.io/riyueji-web/">
+  <title>日月集 · 塔罗</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="s-a2c57880f234ffbb.css">
+  <script defer src="s-f7f2e5efb5fc1245.js"></script>
+</head>
+<body>
+  <header><div class="bar">
+    <button class="brand" data-act="home" aria-label="日月集首页"><img src="mark.svg" width="48" height="48" alt=""><span>日月集</span></button>
+    <nav aria-label="牌面风格" id="themes">
+      <button data-theme="minimal" aria-pressed="true"><i></i>简约</button>
+      <button data-theme="vision" aria-pressed="false"><i></i>异画</button>
+      <button data-theme="classic" aria-pressed="false"><i></i>经典</button>
+    </nav>
+    <div class="tools">
+      <button data-act="gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4.4 5.7 4.1 2 5.2v14c3.8-1.2 7-.9 10 .9 3-1.8 6.2-2.1 10-.9v-14C18.3 4.1 15 4.4 12 6v14"/></svg>图鉴</button>
+      <button data-act="journal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M13 3v8l2.5-2 2.5 2V3M3 7h4m-4 5h4m-4 5h4"/></svg>记录</button>
+      <button type="button" class="music-switch" data-act="music" aria-label="背景音乐" aria-pressed="true" title="关闭背景音乐">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 18.5V6l12-3v12.5M9 9.5l12-3"/>
+          <ellipse cx="6" cy="18.5" rx="3" ry="2.4"/><ellipse cx="18" cy="15.5" rx="3" ry="2.4"/>
+          <path class="music-star" d="M4 4Q4.3 7 7 7.5Q4.3 8 4 11Q3.7 8 1 7.5Q3.7 7 4 4Z"/>
+          <path class="music-cut" d="M3 3l18 18"/>
+        </svg>
+      </button>
+    </div>
+  </div></header>
+  <main id="main" tabindex="-1"></main>
+  <audio id="music-track" hidden loop preload="metadata" src="sfx/antique.mp3"></audio>
+  <dialog id="panel" aria-labelledby="panelTitle"></dialog>
+  <dialog id="detail" aria-labelledby="detailTitle"></dialog>
+  <div id="status" role="status" aria-live="polite"></div>
+  <noscript>请在浏览器中启用 JavaScript 以使用本地抽牌。</noscript>
+</body>
+</html>

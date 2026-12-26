@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1440" viewBox="0 0 360 1440" preserveAspectRatio="none">
+  <!-- An opaque top, an irregular wash about a third of a card deep, then clear paper. -->
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2=".14" y2="1">
+      <stop offset=".79" stop-color="#fff"/>
+      <stop offset=".9" stop-color="#fff" stop-opacity=".77"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain" x="-10%" y="-12%" width="120%" height="124%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".031 .13" numOctaves="3" seed="26" result="fibres"/>
+      <feDisplacementMap in="SourceGraphic" in2="fibres" scale="30" xChannelSelector="G" yChannelSelector="R"/>
+    </filter>
+  </defs>
+  <path fill="#fff" d="M0 0H360V608H0Z"/>
+  <g filter="url(#grain)">
+    <path fill="url(#wash)" d="M-20 560H380V705C272 704 183 786 105 781S5 822-20 831Z"/>
+    <path fill="#fff" fill-opacity=".68" d="M-20 570H380V657C265 703 170 710-20 784Z"/>
+    <path fill="#fff" d="M-20 565H380V640Q278 671 196 675T-20 738Z"/>
+    <path stroke="#fff" stroke-linecap="round" fill="none" opacity=".46" stroke-width="6" d="M-12 790Q116 734 205 722M124 746Q254 726 370 677M15 802L94 773"/>
+    <path stroke="#fff" stroke-linecap="round" fill="none" opacity=".52" stroke-width="2" d="M-12 801L135 756M19 806L138 765M246 722L378 676M211 753L376 697"/>
+  </g>
+</svg>
